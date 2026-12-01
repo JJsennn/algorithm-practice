@@ -1,3 +1,4 @@
+//字符串哈希选好模数和底数就ok了
 #include<bits/stdc++.h>
 using namespace std;
 const int mod1=1000000007;
