@@ -1,3 +1,5 @@
+//这题可以用到贪心策略：眼前的特殊值便可以影响整个答案，在这题便是怨气最大的最先安排
+//dsu判断是不是在同一监狱
 #include <bits/stdc++.h>
 using namespace std;
 struct DSU {
