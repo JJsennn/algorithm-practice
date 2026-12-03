@@ -1,3 +1,5 @@
+//a，b有没有构成小团体用dsu查查
+
 #include<bits/stdc++.h>
 using namespace std;
 vector<int>fa,sz;
