@@ -1,3 +1,5 @@
+//dfs模版
+
 #include<bits/stdc++.h>
 using namespace std;
 int dx[4] = {0, 0, 1, -1};
