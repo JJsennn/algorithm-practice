@@ -1,3 +1,5 @@
+//并查集模版...
+
 #include<bits/stdc++.h>
 using namespace std;
 vector<int>fa,sz;
