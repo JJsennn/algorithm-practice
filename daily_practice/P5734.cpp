@@ -33,7 +33,7 @@ int main(){
             case 4:{
                 string str;cin>>str;
                 int pos=s.find(str);
-                if(pos==s.end()-s.begin()){
+                if(pos==string::npos){
                     cout<<-1<<'\n';
                     break;
                 }
