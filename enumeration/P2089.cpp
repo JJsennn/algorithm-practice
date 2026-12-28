@@ -1,3 +1,5 @@
+//枚举所有情况,dfs自然满足最小字典序S
+
 #include <bits/stdc++.h>
 using namespace std;
 int n;
